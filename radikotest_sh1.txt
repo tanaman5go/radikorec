@@ -1,0 +1,9 @@
+
+#### 
+ffmpeg -headers "X-Radiko-AuthToken: ${authtoken}" -y -i "${url}" -bsf:a aac_adtstoasc -acodec copy sample.m4a
+
+curl -s -b cookie.txt -o /dev/null https://radiko.jp/ap/member/webapi/member/logout
+# 
+rm -f cookie.txt
+# 
+
